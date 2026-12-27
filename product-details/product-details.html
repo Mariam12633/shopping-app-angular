@@ -1,12 +1,21 @@
+<div *ngIf="message"
+     class="toast-success"
+     role="status">
+
+  <span>✓</span>
+  {{ message }}
+
+</div>
+
 <div *ngIf="product"> 
-  <img [src]="product?.img">
+  <img [src]="product.img">
 
-  <h2>{{ product?.product_title }}</h2>
-  <p>ID : {{ product?.get_id() }}</p>
-  <p>Prix : {{ product?.get_price() }} DH</p>
+  <h2>{{ product.product_title }}</h2>
+  <p>ID : {{ product.get_id() }}</p>
+  <p>Price : {{ product.get_price() }} MAD</p>
 
- <button routerLink="/shopping">Retour</button>
- <button (click)="Ajouter(product)">Ajouter</button>
- <button routerLink="/panier" >Afficher_panier</button>
+ <button routerLink="/shopping"> Back to Products</button>
+ <button (click)="Ajouter(product)">  Add to Cart</button>
+ <button routerLink="/panier" > View Cart</button>
 </div>
 

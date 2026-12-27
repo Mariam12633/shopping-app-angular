@@ -1,12 +1,27 @@
-<div class="Users" >
-  <h1>Inscrire</h1>
+¡<form class="Users" (ngSubmit)="AddUser()">
+
+  <h1>Create an Account</h1>
+
   <div>
-  <input type="text" name="username" [(ngModel)]="NewtUser"   placeholder="Nom d'utilisateur">
-</div>
-<div>
-  <input type="text" name="passworld" [(ngModel)]="Newpassworld"  placeholder="Mot de passe">
-</div>
-<button (click)="AddUser()" >Entrer</button>
-<button  routerLink="/users">Retour</button>
-<p>{{message}}</p>
-</div>
+    <input type="text"
+           name="username"
+           [(ngModel)]="NewtUser"
+           placeholder="Username">
+  </div>
+
+  <div>
+    <input type="password"
+           name="passworld"
+           [(ngModel)]="Newpassworld"
+           placeholder="Password">
+  </div>
+
+  <button type="submit">Sign Up</button>
+
+  <button type="button" routerLink="/users">
+    Back to Login
+  </button>
+
+  <p role="alert">{{ message }}</p>
+
+</form>

@@ -1,13 +1,27 @@
-<div class="Users" *ngIf="!Inscrire">
-  <h1>LOGIN</h1>
-  <div>
-  <input type="text" name="username" [(ngModel)]="currentUser"   placeholder="Nom d'utilisateur">
-</div>
-<div>
-  <input type="text" name="passworld" [(ngModel)]="passworld"  placeholder="Mot de passe">
-</div>
-<button (click)="check()">Confirmer</button>
-<button  routerLink="/user-log-in">inscrire</button>
-<p>{{message}}</p>
-</div>
+<form class="Users" (ngSubmit)="check()">
 
+  <h1>Log In</h1>
+
+  <div>
+    <input type="text"
+           name="username"
+           [(ngModel)]="currentUser"
+           placeholder="Username">
+  </div>
+
+  <div>
+    <input type="password"
+           name="passworld"
+           [(ngModel)]="passworld"
+           placeholder="Password">
+  </div>
+
+  <button type="submit">Log In</button>
+
+  <button type="button" routerLink="/user-log-in">
+    Create an Account
+  </button>
+
+  <p role="alert">{{ message }}</p>
+
+</form>

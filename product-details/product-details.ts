@@ -14,6 +14,8 @@ import { RouterLink } from '@angular/router';
 })
 export class ProductDetails  {
  product?: Product;
+ message: string = '';
+private timeoutId?: ReturnType<typeof setTimeout>;
  constructor(private route: ActivatedRoute ,private  ShoppingService: ShoppingService ){}
 ngOnInit(){
 const id = this.route.snapshot.paramMap.get('id');
@@ -21,7 +23,16 @@ if(id){
   this.product=this.ShoppingService.getProducts().find(p =>p.get_id()===id);
 }
 }
-Ajouter(p:Product){
+Ajouter(p: Product) {
+
   this.ShoppingService.ajouter(p);
+
+  this.message = `${p.product_title} added to cart successfully!`;
+
+  clearTimeout(this.timeoutId);
+
+  this.timeoutId = setTimeout(() => {
+    this.message = '';
+  }, 3000);
 }
 }

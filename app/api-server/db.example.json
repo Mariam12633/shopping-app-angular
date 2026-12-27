@@ -1,0 +1,49 @@
+{
+  "products": [
+    {
+      "id": "AER22",
+      "name": "SAM 12-inch Tablet",
+      "price": 2334,
+      "category": "Tablette",
+      "imageUrl": ""
+    },
+    {
+      "id": "EFRRR",
+      "name": "iPhone 14",
+      "price": 11000,
+      "category": "Phone",
+      "imageUrl": ""
+    },
+    {
+      "id": "SQZEE",
+      "name": "48-inch Smart TV",
+      "price": 8000,
+      "category": "TV",
+      "imageUrl": ""
+    },
+    {
+      "id": "RTVVV",
+      "name": "iPhone 13",
+      "price": 1100,
+      "category": "Phone",
+      "imageUrl": ""
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "username": "demo",
+      "password": "Demo1234"
+    },
+    {
+      "id": 2,
+      "username": "testuser",
+      "password": "Test1234"
+    }
+  ],
+  "cart": {
+    "items": [],
+    "totalPrice": 0,
+    "totalQuantity": 0
+  }
+}

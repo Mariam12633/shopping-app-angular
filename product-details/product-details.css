@@ -10,3 +10,7 @@ button {
 button:hover {
   background: #2c5282;
 }
+button {
+  margin-right: 10px;
+  margin-bottom: 10px;
+}
