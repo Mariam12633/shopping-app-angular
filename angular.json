@@ -28,7 +28,13 @@
             "main": "main.ts",
             "polyfills": [],
             "tsConfig": "tsconfig.app.json",
-            "assets": [],
+            "assets": [
+  {
+    "glob": "**/*",
+    "input": "assets",
+    "output": "assets"
+  }
+],
             "styles": [
               "styles.css"
             ],
@@ -75,5 +81,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": false
   }
 }

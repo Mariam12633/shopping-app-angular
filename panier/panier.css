@@ -47,3 +47,37 @@ button {
 button:hover {
   background: #2c5282;
 }
+.panier-vide {
+  text-align: center;
+  margin: 80px auto;
+  padding: 40px;
+  max-width: 500px;
+  background-color: #f8fafc;
+  border-radius: 12px;
+  font-family: Arial, sans-serif;
+}
+
+.panier-vide h3 {
+  font-size: 24px;
+  color: #1e293b;
+  margin-bottom: 12px;
+}
+
+.panier-vide p {
+  color: #64748b;
+  font-size: 16px;
+  margin-bottom: 25px;
+}
+
+.panier-vide button {
+  background-color: #2874a6;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.panier-vide button:hover {
+  background-color: #1b4f72;
+}
