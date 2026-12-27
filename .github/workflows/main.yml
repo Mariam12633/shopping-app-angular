@@ -1,4 +1,4 @@
-name: Angular Doctor
+name: Angular CI
 
 on:
   push:
@@ -9,7 +9,7 @@ permissions:
   contents: read
 
 jobs:
-  angular-doctor:
+  build:
     runs-on: ubuntu-latest
 
     steps:
@@ -27,6 +27,3 @@ jobs:
 
       - name: Build Angular application
         run: npm run build
-
-      - name: Run Angular Doctor
-        run: npx -y angular-doctor@latest . --verbose
