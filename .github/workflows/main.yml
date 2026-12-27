@@ -1,18 +1,32 @@
 name: Angular Doctor
+
 on:
   push:
     branches: [main]
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
   angular-doctor:
     runs-on: ubuntu-latest
+
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build Angular application
+        run: npm run build
 
       - name: Run Angular Doctor
-        uses: antonygiomarxdev/angular-doctor@v1.2.0
-        with:
-          directory: .
-          verbose: true
-          github-token: ${{ secrets.GITHUB_TOKEN }}
+        run: npx -y angular-doctor@latest . --verbose
